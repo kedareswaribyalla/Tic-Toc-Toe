@@ -69,7 +69,7 @@ def reset():
     for btn in buttons:
         btn.config(text="", bg=colors["bg"], state="normal")
 
-# --- UI Setup ---
+# UI Setup
 frame = tk.Frame(root, bg="#1A1A1A")
 frame.pack(pady=20)
 
@@ -87,4 +87,5 @@ reset_btn = tk.Button(root, text=" Reset Game", font=("Arial", 14, "bold"),
 reset_btn.pack(pady=10)
 
 root.mainloop()
+
 
